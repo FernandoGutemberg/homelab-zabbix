@@ -68,7 +68,7 @@ Portas: **10050** (servidor consulta o agente) e **10051** (agente envia para o 
 ## 🚀 Próximos passos
 
 - [ ] Alertas no **Telegram**
-- [ ] Trocar a senha padrão do usuário Admin
+- [X] Trocar a senha padrão do usuário Admin
 - [ ] Criar um dashboard próprio com os hosts monitorados
 - [ ] Liberar no `ufw` somente as portas necessárias
 
